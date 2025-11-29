@@ -197,8 +197,8 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+**Sudeep H M**
+- GitHub: [@sudeehm](https://github.com/sudeehm)
 
 ## 🙏 Acknowledgments
 
@@ -230,7 +230,7 @@ Track your performance with detailed statistics.
 
 ## 🐛 Known Issues
 
-None currently! Report issues on the [GitHub Issues](https://github.com/YOUR_USERNAME/modern-tictactoe/issues) page.
+None currently! Report issues on the [GitHub Issues](https://github.com/sudeehm/modern-tictactoe/issues) page.
 
 ## 📞 Support
 
@@ -241,3 +241,4 @@ If you have any questions or need help, please open an issue on GitHub.
 **Enjoy the game! 🎮✨**
 
 Made with ❤️ and JavaScript
+
